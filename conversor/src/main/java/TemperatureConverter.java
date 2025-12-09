@@ -13,11 +13,13 @@ public class TemperatureConverter {
         if (conversionType == ConversionType.KELVIN_TO_CELSIUS) {
             if ( temperature < 0 )
                 throw new IllegalArgumentException(INVALID_TEMPERATURE);
+                //Si temperatura es menor a 0 cambiando de kelvin a celsius exception
             return  temperature - KELVIN_CONSTANT;
         }
         else if (conversionType == ConversionType.CELSIUS_TO_KELVIN) {
             if ( temperature < -KELVIN_CONSTANT )
                 throw new IllegalArgumentException(INVALID_TEMPERATURE);
+                // Si la temperatura es menor a la constante de temperatura exception
             return  temperature + KELVIN_CONSTANT;
         }
         return  temperature;
